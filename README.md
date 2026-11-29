@@ -1,0 +1,1 @@
+# szurikenn.github.io
